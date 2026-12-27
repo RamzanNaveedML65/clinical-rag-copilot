@@ -1,0 +1,9 @@
+qdrant-client
+rank-bm25
+numpy
+pandas
+requests
+streamlit
+fastapi
+uvicorn
+pytest

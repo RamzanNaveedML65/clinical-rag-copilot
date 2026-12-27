@@ -1,0 +1,9 @@
+[{"q":"When should staff clean hands?","role":"nurse","doc":"hand"},
+{"q":"What is the hand hygiene target compliance?","role":"admin","doc":"hand"},
+{"q":"How fast must a doctor review suspected sepsis?","role":"nurse","doc":"sepsis"},
+{"q":"What does discharge require?","role":"doctor","doc":"discharge"},
+{"q":"When do high risk patients get a follow-up call?","role":"nurse","doc":"discharge"},
+{"q":"Who receives privacy breach reports?","role":"admin","doc":"privacy"},
+{"q":"When are serious incidents reviewed?","role":"admin","doc":"audit"},
+{"q":"When are serious incidents reviewed?","role":"nurse","doc":null},
+{"q":"What is the cafeteria lunch menu?","role":"nurse","doc":null}]
